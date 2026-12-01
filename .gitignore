@@ -1,0 +1,7 @@
+/kanji-anki
+/kanji-anki.exe
+/state/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
